@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <title>五星圆桌</title>
+  <defs>
+    <radialGradient id="jade"><stop stop-color="#42886e"/><stop offset=".68" stop-color="#195241"/><stop offset="1" stop-color="#0c3027"/></radialGradient>
+    <linearGradient id="rim" x2=".36" y2="1"><stop stop-color="#fff3bd"/><stop offset="1" stop-color="#bf9041"/></linearGradient>
+    <path id="star" d="M0-10.6 3.2-3.9 10.3-3 5.1 2.1 6.5 9.2 0 5.8-6.5 9.2-5.1 2.1-10.3-3-3.2-3.9Z"/>
+  </defs>
+  <circle cx="40" cy="40" r="38.3" fill="url(#jade)" stroke="url(#rim)" stroke-width="2.8"/>
+  <circle cx="40" cy="40" r="24" fill="none" stroke="#dbb464" stroke-width="1.6"/>
+  <circle cx="40" cy="40" r="11.5" fill="#164636" stroke="url(#rim)" stroke-width="2.8"/>
+  <path fill="#fff0b9" d="M40 33 46 40 40 47 34 40Z"/>
+  <g stroke="#12382e" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">
+    <use href="#star" x="40" y="16" fill="#ffcd59"/>
+    <use href="#star" x="17" y="33" fill="#fffae8"/>
+    <use href="#star" x="63" y="33" fill="#9af6ce"/>
+    <use href="#star" x="26" y="59" fill="#e8b6ff"/>
+    <use href="#star" x="54" y="59" fill="#a9d8ff"/>
+  </g>
+</svg>
