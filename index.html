@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102f26">
+<title>古树办公室 · AI 赛博公司｜苏梓</title>
+<meta name="description" content="在古树里遇见五位 AI 同事。看他们开会、接任务，试着安排一次分工，翻阅苏梓的创作手记。">
+<link rel="icon" href="art-five-seats.svg">
+<link rel="stylesheet" href="gallery.css">
+<meta property="og:title" content="古树办公室 · 一家只有一个人类的 AI 赛博公司">
+<meta property="og:description" content="来古树里遇见五位 AI 同事，听一场圆桌会议，试着给他们分个工。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lkj-louis.github.io/grove/">
+<meta property="og:image" content="https://lkj-louis.github.io/grove/cover.jpg">
+<meta property="og:image:alt" content="苏梓的古树办公室">
+</head>
+<body>
+<header id="home">
+<nav class="wrap" aria-label="作品导览">
+<a class="brand" href="#home"><img src="art-five-seats.svg" width="36" height="36" alt="">AI 赛博公司</a>
+<div><a href="#members">成员<span>名册</span></a><a href="#versions"><span>版本</span>沿革</a><a href="#library"><i data-icon="books"></i>资料室</a></div>
+</nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="headline">
+<div class="wood" aria-hidden="true"></div>
+<div class="wrap opening">
+<div class="intro">
+<div class="by"><i data-icon="sprig"></i>苏梓的个人作品</div>
+<h1 id="headline"><img src="art-nameplate.svg" alt="古树办公室" width="1136" height="316"></h1>
+<p class="lead">森林深处，有一家只有一个人类的公司。</p>
+<p>两只基米猫、两条做题龙和一条大肥鱼，<br>分别来自三个不同的 AI 平台。</p>
+<p>我给他们安排了工位、职责、预算和家规。<br>终于不用每天在三个聊天窗口之间来回传话了。</p>
+<div class="actions"><button class="gold" id="tour"><i data-icon="play"></i>看一分钟短片</button><button id="handbook"><i data-icon="books"></i>读体验手册</button></div>
+</div>
+<div id="frameSlot">
+<div class="stage" id="stage">
+<div class="painting" id="painting">
+<div class="view"><div class="field"><canvas id="map" width="1280" height="720" aria-label="古树办公室互动演示，点选人物可查看分工"></canvas>
+<div id="labels"></div></div></div>
+<div class="maptools"><button id="pause" aria-label="暂停演示"></button><button id="expand" aria-label="放大地图"></button></div>
+<div id="notice" role="status"></div>
+</div>
+<section id="theater" aria-label="圆桌剧情演示" hidden>
+<div class="topic"><span id="topic"></span><button id="skip" type="button">直接入座</button></div>
+<div id="dialogue" hidden><div class="speaker"><span id="voice"></span><strong id="speaker"></strong><small id="lineCount"></small></div>
+<p id="words" aria-live="polite"></p>
+<div id="cueBar"><button id="cuePrev" aria-label="上一句"><i data-icon="back"></i></button><button id="replay">重播</button><button id="cueNext">下一句</button></div></div>
+</section>
+<div class="modes" id="modes" role="group" aria-label="切换演示场景"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="wrap section roster" id="members">
+<div class="sectionHead"><h2><i data-icon="sprig"></i>成员名册</h2><button class="text" id="planBtn">体验项目分工<i data-icon="next"></i></button></div>
+<div id="team"></div>
+</section>
+<section id="versions" class="timeline section">
+<div class="wrap">
+<div class="sectionHead"><h2><i data-icon="sprig"></i>版本沿革</h2><div id="tabs" role="group" aria-label="选择历史版本"></div></div>
+<div class="history">
+<button id="history" aria-label="放大历史截图"><img id="shot" loading="lazy" alt=""><i data-icon="expand"></i></button>
+<div class="chapter">
+<div id="edition"></div>
+<h3 id="chapter"></h3>
+<p id="story"></p>
+<div class="turn"><button class="screenSwitch" id="ringStory" hidden>看额度环</button><button id="before" aria-label="上一个版本"><i data-icon="back"></i></button><span id="count"></span><button id="after" aria-label="下一个版本"><i data-icon="next"></i></button><button class="screenSwitch" id="device" hidden>手机原图</button></div>
+</div>
+</div>
+</div>
+</section>
+<section class="wrap section" id="library">
+<div class="sectionHead"><h2><i data-icon="sprig"></i>资料室</h2><span class="hint">苏梓 · V12.2 资料集</span></div>
+<div id="mainBooks"></div>
+<details><summary>评审资料、规则样本与图集<i data-icon="down"></i></summary><div id="extras"></div></details>
+<div class="downloads">
+<strong>下载收藏</strong>
+<a download="AI赛博公司-体验手册.pdf" href="files-guide.pdf"><i data-icon="save"></i>体验手册 <small>PDF · 1.32 MB</small></a>
+<a download="AI赛博公司-精选合订本.pdf" href="files-selection.pdf"><i data-icon="save"></i>前三册合订本 <small>PDF · 5.92 MB</small></a>
+
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span>苏梓 · AI 赛博公司　非商业作品展示</span><a href="license.txt">基于 Star Office UI · Ring Hyacinth &amp; Simon Lee<span>素材许可 <i data-icon="external"></i></span></a></div></footer>
+<dialog id="big" aria-label="放大办公室"></dialog>
+<dialog id="modal" aria-labelledby="title">
+<div class="bar"><h2 id="title"></h2><button class="close" aria-label="关闭"><i data-icon="close"></i></button></div>
+<div id="body" tabindex="0" role="region" aria-labelledby="title"></div>
+<div id="controls"></div>
+</dialog>
+<dialog id="plate" aria-labelledby="plateTitle">
+  <div class="bar"><h2 id="plateTitle">查看插图</h2><span id="plateCount" aria-live="polite"></span><button class="close" id="plateExit" type="button" aria-label="返回正文" title="返回正文" autofocus><i data-icon="close"></i></button></div>
+  <div id="plateView" role="group" aria-label="插图，可拖动查看，使用加减键缩放" tabindex="0"><img id="plateImage" draggable="false" hidden alt=""></div>
+  <div class="plate-tools">
+    <button id="platePrev" aria-label="上一张" title="上一张"><i data-icon="back"></i></button>
+    <button id="plateLess" aria-label="缩小" title="缩小">−</button>
+    <span id="platePct" aria-live="polite">100%</span>
+    <button id="plateMore" aria-label="放大" title="放大">＋</button>
+    <button id="plateFit">看全图</button>
+    <button id="plateNext" aria-label="下一张" title="下一张"><i data-icon="next"></i></button>
+  </div>
+</dialog>
+<dialog id="flow-dialog" aria-labelledby="flow-title">
+        <div class="flow-title"><h2 id="flow-title">项目分工</h2><button type="button" id="flow-close" aria-label="关闭项目分工">×</button></div>
+        <div class="sample">简化体验版 · 本页演练，不派单、不扣费。</div><div class="flow-picker"><label for="flow-project">项目</label><select id="flow-project"></select></div>
+        <nav id="flow-tabs" aria-label="项目管理"><button data-pane="plan">流程分工</button><button data-pane="team">人员与接替</button><button data-pane="preview">流程预览</button></nav>
+        <div id="flow-body"></div>
+        <div id="flow-foot"><span role="status" id="flow-msg"></span><button id="flow-save" class="primary-btn">预览执行流程</button></div>
+    </dialog>
+<script src="books.js"></script>
+<script src="articles.js"></script>
+<script src="routes.js"></script>
+<script src="stories.js"></script>
+<script src="scene.js"></script>
+<script src="studio.js"></script>
+<script src="figures.js"></script>
+<script src="planner.js"></script>
+</body></html>
